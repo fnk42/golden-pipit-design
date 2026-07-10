@@ -1,0 +1,16 @@
+{
+  "name": "@golden-pipit/design",
+  "version": "0.4.0",
+  "description": "Golden Pipit Group design system — Untitled UI conventions, GPG brand scales, semantic tokens.",
+  "repository": "github:fnk42/golden-pipit-design",
+  "type": "module",
+  "main": "tokens/tokens.js",
+  "exports": {
+    ".": "./tokens/tokens.js",
+    "./tokens.js": "./tokens/tokens.js",
+    "./primitives.css": "./tokens/primitives.css",
+    "./semantic.css": "./tokens/semantic.css",
+    "./brand-golden-pipit.css": "./tokens/brand-golden-pipit.css"
+  },
+  "files": ["tokens", "foundations", "brands", "components", "templates", "CLAUDE.md", "README.md"]
+}

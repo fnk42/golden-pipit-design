@@ -1,0 +1,58 @@
+/* golden-pipit-design · GPG brand primitives + semantic overrides.
+ * Import AFTER primitives.css and semantic.css. This file:
+ *   1. replaces --color-brand-* with the navy scale
+ *   2. adds --color-gold-* and --color-teal-* accent scales
+ *   3. applies the GPG mapping shift (solid=700, hover=800, border=600)
+ *      because navy is darker than the Untitled UI reference purple.
+ * See brands/golden-pipit.md for contrast evidence. */
+
+@theme {
+  /* brand = navy (source #0F1C2E anchors at 950) */
+  --color-brand-50: #f5f7fa;
+  --color-brand-100: #ebf0f6;
+  --color-brand-200: #d8e1ed;
+  --color-brand-300: #bccbdf;
+  --color-brand-400: #94aac9;
+  --color-brand-500: #7a94b7;
+  --color-brand-600: #5c779e;
+  --color-brand-700: #49648a;
+  --color-brand-800: #3c516e;
+  --color-brand-900: #324258;
+  --color-brand-950: #0f1c2e;
+
+  /* gold accent (source #F5A623 anchors at 400) */
+  --color-gold-50: #fef6ec;
+  --color-gold-100: #fdedd9;
+  --color-gold-200: #f9dab4;
+  --color-gold-300: #f2bf7e;
+  --color-gold-400: #f5a623;
+  --color-gold-500: #cc7f00;
+  --color-gold-600: #a66500;
+  --color-gold-700: #8d5400;
+  --color-gold-800: #744300;
+  --color-gold-900: #603600;
+  --color-gold-950: #432300;
+
+  /* teal accent (source #0F6E56 anchors at 700) */
+  --color-teal-50: #f3f9f6;
+  --color-teal-100: #e7f2ee;
+  --color-teal-200: #d0e6dd;
+  --color-teal-300: #afd3c5;
+  --color-teal-400: #7db7a2;
+  --color-teal-500: #5ca28b;
+  --color-teal-600: #34876e;
+  --color-teal-700: #0f6e56;
+  --color-teal-800: #1b5d4a;
+  --color-teal-900: #1b4b3c;
+  --color-teal-950: #073428;
+}
+
+/* GPG mapping shift — one step darker than Untitled UI defaults.
+ * Rationale: stock mapping passes AA by +0.08 / +0.11 (no headroom). */
+:root {
+  --color-bg-brand-solid: var(--color-brand-700);        /* 6.05 w/ white */
+  --color-bg-brand-solid-hover: var(--color-brand-800);  /* 8.09 */
+  --color-border-brand: var(--color-brand-600);          /* 4.58 (need 3.0) */
+  --color-text-brand-tertiary: var(--color-brand-700);   /* 6.05 */
+}
+/* Dark mode unchanged: border-brand = brand-400 (8.35 on neutral-950). */
