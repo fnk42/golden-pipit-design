@@ -21,11 +21,23 @@ You are reading the canonical Golden Pipit Group design system (v0.4).
 - Type: Geist preferred, Inter alternative. Metric pattern: Text sm/Semibold
   `text-tertiary` label over Display sm/Semibold `text-primary` value.
 - If a needed token or spec is missing: STOP and say so. Do not invent.
+- **NEVER use Tailwind's `max-w-{size}` utilities.** Tailwind v4 resolves them
+  against the `--spacing-*` namespace, and `primitives.css` defines
+  `--spacing-sm: 6px`. So `max-w-sm` silently means **six pixels**, not a
+  container width. Defining `--container-*` does not win; spacing takes
+  precedence. Use `maxw-*` from `tokens/widths.css`.
 
 ## Environment recipes
 
-- **Tailwind v4 project:** import `tokens/primitives.css` → `tokens/semantic.css`
-  → `tokens/brand-golden-pipit.css`, in that order.
+- **Tailwind v4 project:** import in this order —
+  `tokens/primitives.css` → `tokens/semantic.css` →
+  `tokens/brand-golden-pipit.css` → `tokens/tailwind-utilities.css` →
+  `tokens/utility-colors.css` → `tokens/widths.css`.
+
+  The last three are required, not optional. Without `tailwind-utilities.css`
+  the semantic layer generates **no Tailwind classes at all** (it is declared
+  as plain `:root` custom properties, which Tailwind does not read). Without
+  `widths.css` there is no usable max-width scale — see the warning below.
 - **No build step (Claude artifacts, plain HTML, HTML→PDF decks, email):**
   use `tokens/tokens.js` — a resolved JS object of the semantic layer with the
   GPG brand + mapping shift already applied. Import or paste it; reference
