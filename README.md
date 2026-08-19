@@ -20,8 +20,9 @@ or Claude Code — uses this repo the same way:
 2. **Every project repo** gets a copy of `templates/DESIGN.md` committed at
    its root, with the brand block filled in. Claude Code reads it on every
    session; it is the project-local contract.
-3. **Tokens:** copy `tokens/primitives.css`, `tokens/semantic.css`, and the
-   brand file (`tokens/brand-golden-pipit.css`) into the project, imported
+3. **Tokens:** copy `tokens/primitives.css`, `tokens/semantic.css`, the brand
+   file (`tokens/brand-golden-pipit.css`), plus `tokens/tailwind-utilities.css`,
+   `tokens/utility-colors.css` and `tokens/widths.css` into the project, imported
    in that order. Components must only ever reference the **semantic
    layer** — never primitives, never raw hexes.
    Alternatively install as a dependency so tokens can't drift:

@@ -1,0 +1,25 @@
+/* golden-pipit-design · WIDTHS scale (project-local binding).
+ *
+ * foundations/03-spacing-and-layout.md specifies width-{xxs..6xl}, but no
+ * token file ships them.
+ *
+ * Tailwind's own `max-w-{size}` utilities CANNOT be used in this project:
+ * Tailwind v4 resolves them against the --spacing-* namespace, and
+ * primitives.css defines --spacing-sm: 6px. So `max-w-sm` silently means SIX
+ * PIXELS, not a container width. That is a real collision between the design
+ * system's named spacing scale and Tailwind's container scale.
+ *
+ * `maxw-*` below is deliberately outside Tailwind's namespace so it cannot be
+ * shadowed. Values are the documented WIDTHS table verbatim.
+ */
+@utility maxw-xxs { max-width: 320px; }
+@utility maxw-xs  { max-width: 384px; }
+@utility maxw-sm  { max-width: 480px; }
+@utility maxw-md  { max-width: 560px; }
+@utility maxw-lg  { max-width: 640px; }
+@utility maxw-xl  { max-width: 768px; }
+@utility maxw-2xl { max-width: 1024px; }
+@utility maxw-3xl { max-width: 1280px; }
+@utility maxw-4xl { max-width: 1440px; }
+@utility maxw-5xl { max-width: 1600px; }
+@utility maxw-6xl { max-width: 1920px; }

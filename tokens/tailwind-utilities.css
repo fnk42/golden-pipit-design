@@ -1,0 +1,283 @@
+/* golden-pipit-design · Tailwind v4 utility bridge.
+ *
+ * The shipped semantic.css declares Layer 3 tokens as plain :root custom
+ * properties, so Tailwind generates no utilities for them. This file exposes
+ * each existing semantic token under the class name the naming conventions
+ * already document ("Tailwind utility usage maps semantic tokens, e.g.
+ * text-primary resolves through tokens/semantic.css").
+ *
+ * It adds NO new tokens and changes NO values — it is purely a binding layer.
+ * Generated from semantic.css; regenerate rather than hand-editing.
+ */
+
+@utility text-primary {
+  color: var(--color-text-primary);
+}
+
+@utility text-primary-on-brand {
+  color: var(--color-text-primary-on-brand);
+}
+
+@utility text-secondary {
+  color: var(--color-text-secondary);
+}
+
+@utility text-secondary-hover {
+  color: var(--color-text-secondary-hover);
+}
+
+@utility text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+@utility text-tertiary-hover {
+  color: var(--color-text-tertiary-hover);
+}
+
+@utility text-quaternary {
+  color: var(--color-text-quaternary);
+}
+
+@utility text-placeholder {
+  color: var(--color-text-placeholder);
+}
+
+@utility text-brand-primary {
+  color: var(--color-text-brand-primary);
+}
+
+@utility text-brand-secondary {
+  color: var(--color-text-brand-secondary);
+}
+
+@utility text-brand-secondary-hover {
+  color: var(--color-text-brand-secondary-hover);
+}
+
+@utility text-brand-tertiary {
+  color: var(--color-text-brand-tertiary);
+}
+
+@utility text-brand-tertiary-alt {
+  color: var(--color-text-brand-tertiary-alt);
+}
+
+@utility text-error-primary {
+  color: var(--color-text-error-primary);
+}
+
+@utility text-warning-primary {
+  color: var(--color-text-warning-primary);
+}
+
+@utility text-success-primary {
+  color: var(--color-text-success-primary);
+}
+
+@utility border-primary {
+  border-color: var(--color-border-primary);
+}
+
+@utility border-secondary {
+  border-color: var(--color-border-secondary);
+}
+
+@utility border-secondary-alt {
+  border-color: var(--color-border-secondary-alt);
+}
+
+@utility border-tertiary {
+  border-color: var(--color-border-tertiary);
+}
+
+@utility border-brand {
+  border-color: var(--color-border-brand);
+}
+
+@utility border-brand-alt {
+  border-color: var(--color-border-brand-alt);
+}
+
+@utility border-error {
+  border-color: var(--color-border-error);
+}
+
+@utility border-error-subtle {
+  border-color: var(--color-border-error-subtle);
+}
+
+@utility fg-primary {
+  color: var(--color-fg-primary);
+}
+
+@utility fg-secondary {
+  color: var(--color-fg-secondary);
+}
+
+@utility fg-secondary-hover {
+  color: var(--color-fg-secondary-hover);
+}
+
+@utility fg-tertiary {
+  color: var(--color-fg-tertiary);
+}
+
+@utility fg-tertiary-hover {
+  color: var(--color-fg-tertiary-hover);
+}
+
+@utility fg-quaternary {
+  color: var(--color-fg-quaternary);
+}
+
+@utility fg-quaternary-hover {
+  color: var(--color-fg-quaternary-hover);
+}
+
+@utility fg-brand-primary {
+  color: var(--color-fg-brand-primary);
+}
+
+@utility fg-brand-primary-alt {
+  color: var(--color-fg-brand-primary-alt);
+}
+
+@utility fg-brand-secondary {
+  color: var(--color-fg-brand-secondary);
+}
+
+@utility fg-error-primary {
+  color: var(--color-fg-error-primary);
+}
+
+@utility fg-error-secondary {
+  color: var(--color-fg-error-secondary);
+}
+
+@utility fg-warning-primary {
+  color: var(--color-fg-warning-primary);
+}
+
+@utility fg-warning-secondary {
+  color: var(--color-fg-warning-secondary);
+}
+
+@utility fg-success-primary {
+  color: var(--color-fg-success-primary);
+}
+
+@utility fg-success-secondary {
+  color: var(--color-fg-success-secondary);
+}
+
+@utility bg-primary {
+  background-color: var(--color-bg-primary);
+}
+
+@utility bg-primary-alt {
+  background-color: var(--color-bg-primary-alt);
+}
+
+@utility bg-primary-hover {
+  background-color: var(--color-bg-primary-hover);
+}
+
+@utility bg-primary-solid {
+  background-color: var(--color-bg-primary-solid);
+}
+
+@utility bg-secondary {
+  background-color: var(--color-bg-secondary);
+}
+
+@utility bg-secondary-alt {
+  background-color: var(--color-bg-secondary-alt);
+}
+
+@utility bg-secondary-hover {
+  background-color: var(--color-bg-secondary-hover);
+}
+
+@utility bg-secondary-solid {
+  background-color: var(--color-bg-secondary-solid);
+}
+
+@utility bg-tertiary {
+  background-color: var(--color-bg-tertiary);
+}
+
+@utility bg-quaternary {
+  background-color: var(--color-bg-quaternary);
+}
+
+@utility bg-overlay {
+  background-color: var(--color-bg-overlay);
+}
+
+@utility bg-brand-primary {
+  background-color: var(--color-bg-brand-primary);
+}
+
+@utility bg-brand-primary-alt {
+  background-color: var(--color-bg-brand-primary-alt);
+}
+
+@utility bg-brand-secondary {
+  background-color: var(--color-bg-brand-secondary);
+}
+
+@utility bg-brand-solid {
+  background-color: var(--color-bg-brand-solid);
+}
+
+@utility bg-brand-solid-hover {
+  background-color: var(--color-bg-brand-solid-hover);
+}
+
+@utility bg-brand-section {
+  background-color: var(--color-bg-brand-section);
+}
+
+@utility bg-brand-section-subtle {
+  background-color: var(--color-bg-brand-section-subtle);
+}
+
+@utility bg-error-primary {
+  background-color: var(--color-bg-error-primary);
+}
+
+@utility bg-error-secondary {
+  background-color: var(--color-bg-error-secondary);
+}
+
+@utility bg-error-solid {
+  background-color: var(--color-bg-error-solid);
+}
+
+@utility bg-error-solid-hover {
+  background-color: var(--color-bg-error-solid-hover);
+}
+
+@utility bg-warning-primary {
+  background-color: var(--color-bg-warning-primary);
+}
+
+@utility bg-warning-secondary {
+  background-color: var(--color-bg-warning-secondary);
+}
+
+@utility bg-warning-solid {
+  background-color: var(--color-bg-warning-solid);
+}
+
+@utility bg-success-primary {
+  background-color: var(--color-bg-success-primary);
+}
+
+@utility bg-success-secondary {
+  background-color: var(--color-bg-success-secondary);
+}
+
+@utility bg-success-solid {
+  background-color: var(--color-bg-success-solid);
+}
